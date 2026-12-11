@@ -1,56 +1,81 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Personal Website</title>
+    <title>Sowrabha - Personal Website</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="script.js"></script>
 </head>
 <body>
 
-    <header>
-        <h1>Welcome to My Website</h1>
-        <p>Hello! I am Sowrabha.</p>
-        <p>Computer Science Engineering Student</p>
-    </header>
+<header id="home">
+    <h1>Welcome to My Personal Website</h1>
+    <p>Hello! I am Sowrabha</p>
+</header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="resume.html">Resume</a>
-        <a href="biodata.html">Bio-data</a>
-    </nav>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#biodata">Bio-data</a>
+    <a href="#resume">Resume</a>
+</nav>
 
-    <div class="card">
-        <h2>About Me</h2>
-        <p>I am a Computer Science Engineering student.
-        I am interested in learning programming and new technologies.</p>
+<main>
 
-        <button onclick="showMessage()">Know More</button>
-    </div>
+<section class="card">
+    <h2>Home</h2>
+    <h3>About Me</h3>
+    <p>Hello! My name is Sowrabha.</p>
+    <p>I am a 3rd year Computer Science Engineering student at MIT Kundapura under VTU University.</p>
+    <p>I am interested in learning new technologies and improving my technical skills.</p>
+</section>
 
-    <div class="card">
-        <h2>My Details</h2>
-        <p id="details"></p>
-        <script>
-let student = {
-    "name": "Sowrabha",
-    "course": "Computer Science Engineering",
-    "year": "3rd Year"
-};
+<section class="card" id="biodata">
+    <h2>My Bio-data</h2>
 
-document.getElementById("details").innerHTML =
-    "Name: " + student.name + "<br>" +
-    "Course: " + student.course + "<br>" +
-    "Year: " + student.year;
-</script>
-    </div>
-    <script>
-$(document).ready(function(){
-    $("h1").click(function(){
-        alert("You clicked the heading!");
-    });
-});
-</script>
+    <img src="IMG-20251015-WA0001.jpg.jpeg"
+    alt="My Photo" width="180" height="180"
+    style="border-radius:50%; object-fit:cover;
+    border:4px solid #123c69;
+    display:block; margin:20px auto;">
+
+    <h3>Personal Information</h3>
+    <p><b>Name:</b> Sowrabha</p>
+    <p><b>Date of Birth:</b> 12/12/2006</p>
+    <p><b>Gender:</b> Female</p>
+    <p><b>Nationality:</b> Indian</p>
+    <p><b>Language:</b> Kannada</p>
+    <p><b>Email:</b> sowrabhakn@gmail.com</p>
+    <p><b>Address:</b> Hulidevarabana, Sagara, Shivamogga</p>
+
+    <h3>Hobbies</h3>
+    <p>Reading, Singing and Watching Movies</p>
+</section>
+
+<section class="card" id="resume">
+    <h2>My Resume</h2>
+
+    <h3>Career Objective</h3>
+    <p>To build a successful career in Computer Science and improve my skills.</p>
+
+    <h3>Education</h3>
+    <p>B.E. Computer Science Engineering</p>
+    <p>MIT Kundapura - VTU</p>
+    <p>Third Year</p>
+
+    <h3>Technical Skills</h3>
+    <p>HTML, CSS, JavaScript, Python and Java</p>
+
+    <h3>Mini Project</h3>
+    <p><b>Smart Queue Management System</b></p>
+    <p>A system designed to reduce waiting time using digital tokens and queue management.</p>
+
+    <h3>Declaration</h3>
+    <p>I declare that the above information is true to the best of my knowledge.</p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Sowrabha | My Personal Website</p>
+</footer>
 
 </body>
 </html>
