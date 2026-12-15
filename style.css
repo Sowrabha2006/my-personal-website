@@ -1,3 +1,4 @@
+
 /* General page styling */
 * {
     box-sizing: border-box;
@@ -114,4 +115,16 @@ footer {
     main {
         padding: 12px;
     }
+}
+
+/* Professional Round Profile Photo */
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 25px auto;
+    border: 4px solid white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
