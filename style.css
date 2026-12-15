@@ -119,12 +119,12 @@ footer {
 
 /* Professional Round Profile Photo */
 .profile-photo {
-    width: 180px;
-    height: 180px;
+    width: 120px;
+    height: 120px;
     border-radius: 50%;
     object-fit: cover;
     display: block;
-    margin: 25px auto;
-    border: 4px solid white;
+    margin: 20px auto;
+    border: 3px solid white;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
